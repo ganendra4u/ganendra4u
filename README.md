@@ -21,11 +21,11 @@ Hi
 
 <br/>
 
-#### 📊 Ganx Analytics
+<h2 align="center">ganendra4u analystic</h2>
 [![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ganendra4u&theme=react-dark&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
-#### 📱 Contact me
+#<h2 align="center">Contact me📱</h2>
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ganx0000)
 
