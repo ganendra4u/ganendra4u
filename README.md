@@ -14,7 +14,7 @@ Hi
 <br/><br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ganendra4u&label=Profile+Views&color=blueviolet&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=ganendra4u&label=Profile+Views&color=blue&style=flat-square" />
 </div>
 
 <br/>
