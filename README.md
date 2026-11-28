@@ -23,7 +23,7 @@ Hi
 
 <h2 align="center">ganendra4u analystic</h2>
 
-[!Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ganendra4u&theme=dracula)]
+[![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ganendra4u&theme=dracula)]
 
 <h2 align="center">Contact me📱</h2>
 
