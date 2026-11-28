@@ -23,10 +23,9 @@ Hi
 
 <h2 align="center">ganendra4u analystic</h2>
 
-[!Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ganendra4u&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[!Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ganendra4u&theme=dracula)]
 
-
-#<h2 align="center">Contact me📱</h2>
+<h2 align="center">Contact me📱</h2>
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ganx0000)
 
