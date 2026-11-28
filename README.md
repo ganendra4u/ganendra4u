@@ -1,11 +1,7 @@
-<p align="center">
-
-#### **𝙶𝚊𝚗𝚡~𝚐𝚊𝚗𝚎𝚗𝚍𝚛𝚊4𝚞**
 
 ```
 Hi
 ```
-
 <h2 align="center">⚡ Stats ⚡</h2>
 <br>
 <div align=center>
