@@ -27,5 +27,5 @@ Hi
 
 <h2 align="center">Contact me📱</h2>
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ganx0000)
+<h2 align="center">[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ganx0000)</h2>
 
