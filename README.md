@@ -13,6 +13,10 @@ Hi
 
 <br/><br/>
 
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ganendra4u&label=Profile+Views&color=blueviolet&style=flat-square" />
+</div>
+
 <br/>
 
 <h2 align="center">ganendra4u analystic</h2>
