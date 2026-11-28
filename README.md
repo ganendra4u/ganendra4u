@@ -10,15 +10,11 @@ Hi
   <br/>
   <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=ganendra4u&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
 </div>
-
 <br/><br/>
-
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=ganendra4u&label=Profile+Views&color=blue&style=flat-square" />
 </div>
-
 <br/>
-
 <h2 align="center">ganendra4u analystic</h2>
 
 ![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ganendra4u&theme=dracula)
