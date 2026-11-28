@@ -17,8 +17,6 @@ Hi
 
 <br/><br/>
 
-<hr/>
-
 <br/>
 
 <h2 align="center">ganendra4u analystic</h2>
